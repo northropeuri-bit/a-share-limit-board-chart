@@ -1,0 +1,33 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# 输出图片和PDF
+*.png
+*.pdf
+
+# 输出文件夹
+output/
+output12/
+
+# Excel 临时文件
+~$*.xlsx
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Test scripts and temporary result files
+test_*.py
+test_*.xlsx
+*_result*.xlsx
+
+# Excel backup files
+*副本*.xlsx
+
+# Temporary local files or folders
+11
